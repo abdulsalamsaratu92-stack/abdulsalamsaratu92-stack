@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Saratu 👋
 
-<!--
-**abdulsalamsaratu92-stack/abdulsalamsaratu92-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SaaS Customer Support & Onboarding Specialist** working remotely from Nigeria (UTC+1), with hours that overlap Europe and the US.
 
-Here are some ideas to get you started:
+I help SaaS teams keep customers happy: fast, clear answers on the first contact, clean escalations to engineering, and onboarding that gets new users to value quickly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- Handle high-volume chat and email support (50+ tickets a day, replies within 5 minutes)
+- Triage and escalate bugs to QA and engineering with clear reproduction steps
+- Onboard new customers and turn repeat questions into help-center content
+- Build small automations that cut manual follow-ups (Zapier, Make.com)
+
+## Tools
+
+Intercom · Zendesk · Freshdesk · HubSpot · Salesforce · GoHighLevel · Linear · Jira · Slack · Zapier · Make.com · Airtable · Google Workspace
+
+## Recent work
+
+**Customer Success Specialist, VitalizeCare** (healthcare workforce software), 2026: first point of contact for nurses and care staff, resolving login and clock-in issues so shifts were recorded and paid correctly.
+
+## Find me
+
+- Portfolio and intro video: https://abdulsalamsara.my.canva.site/sara2-ptfu
+- LinkedIn: https://www.linkedin.com/in/saratu-abdulsalami92/
+- Email: abdulsalamsaratu92@gmail.com
